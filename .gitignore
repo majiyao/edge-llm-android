@@ -1,0 +1,11 @@
+build/
+*.so
+models/
+.cxx/
+.DS_Store
+*.mnn
+*.weight
+.gradle/
+local.properties
+.idea/
+*.iml
